@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/social-preview.png" width="640" alt="AnySesh — Your AI mate, right inside FL Studio"></p>
 
-<p align="center"><b><a href="../../releases">Download for Windows</a></b> · <a href="https://discord.gg/psbnWQw7JE">Join the Discord</a></p>
+<p align="center"><b><a href="../../releases">Download for Windows</a></b> · <a href="https://discord.gg/psbnWQw7JE">Join the Discord</a> · <a href="https://t.me/anysesh">Telegram</a></p>
 
 # AnySesh™: AI assistant for FL Studio 2026 — public alpha
 
@@ -74,6 +74,7 @@ See [KNOWN_LIMITATIONS.md](KNOWN_LIMITATIONS.md). The short list:
   Attach the log: AnySesh window → **Settings** → **Diagnostics** → **Save log** (0.4 and older: **Collect report**).
 - **Idea:** [share an idea](../../issues/new?template=idea.yml).
 - **Chat:** [join the Discord](https://discord.gg/psbnWQw7JE) — help with setup, bugs, ideas, new releases.
+- **Telegram:** [t.me/anysesh](https://t.me/anysesh) — new releases and a chat.
 - **The maker:** Nick Ivlev — [Instagram @nick_ivlev](https://www.instagram.com/nick_ivlev/).
 
 ## Privacy
