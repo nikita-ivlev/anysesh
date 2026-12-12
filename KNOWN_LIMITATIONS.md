@@ -75,7 +75,10 @@ From 0.5: when you ask for one of these, or FL can't do a step, the chat shows w
 - **Ollama** needs 16 GB RAM and a GPU with 8 GB; on weaker PCs use a cloud model.
   The first answer can take up to 2 minutes while the model loads.
 - **ChatGPT and Gemini** do not work from some countries (Belarus, Russia and others not on
-  the providers' lists). Z.ai, Groq and Ollama are the free options.
+  the providers' lists). Z.ai, Groq, GigaChat and Ollama are the free options.
+- **GigaChat** answers one request at a time on a personal account. Its free tokens last 12 months.
+- **Codex and Copilot CLI** take text only. "Explain this plugin" answers from the knob names, not from a
+  picture of the window. Each request counts toward your ChatGPT or Copilot plan.
 - Free tiers have rate limits: when you hit one, wait a minute.
 
 ## Reporting

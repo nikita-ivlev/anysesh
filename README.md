@@ -31,10 +31,10 @@ Requests work in English and Russian.
 - Windows 10 or 11, 64-bit
 - FL Studio 2026 (version 26) or newer
 - A sample folder on an NTFS drive (not a USB stick, not a network drive)
-- A model for requests in words — pick one in Setup:
-  - **Free:** Z.ai GLM Flash, Groq, or Ollama (runs on your PC; needs 16 GB RAM and an 8 GB GPU)
+- A model for requests in words. You pick it the first time you open AnySesh:
+  - **Free:** Z.ai GLM Flash, Groq, GigaChat, or Ollama (runs on your PC; needs 16 GB RAM and an 8 GB GPU)
   - **Your own key:** Claude, ChatGPT, DeepSeek, Gemini, Qwen, YandexGPT
-  - **Claude Code** (if you already use it)
+  - **A coding tool you already use, no key:** Claude Code, Codex CLI (ChatGPT plan), GitHub Copilot CLI
 
 AnySesh does not ship with a key. You use your own; requests go from your PC
 straight to the provider you picked.
@@ -46,10 +46,11 @@ straight to the provider you picked.
 3. Run it. If Windows SmartScreen says "Windows protected your PC": click **More info → Run anyway**.
    The installer is not code-signed yet. You can check the SHA-256 from the release page first.
 4. Windows asks once for administrator rights: that is loopMIDI, the virtual MIDI port AnySesh uses.
-5. Pick a model and click **Check**. Setup goes on only when the model answers.
-6. Start FL Studio. Add **AnySesh** as an effect on the Master track of the Mixer.
-7. In its window, click **Choose folder…** and pick your samples.
-   Restart FL once after the first sort.
+5. Start FL Studio. Add **AnySesh** as an effect on any track of the Mixer, like any other plugin.
+   The Master track works.
+6. The first time, its window opens on a short setup:
+   - Pick a model, follow its steps and click **Check**. **Next** works when the model answers.
+   - Click **Choose folder…** and pick your samples. Restart FL once after the first sort.
 
 No "AnySesh" in the plugin list? *Options → Manage plugins → Find installed plugins.*
 FL does not react? *Options → MIDI settings:* input `fl-mcp` is on, controller type
