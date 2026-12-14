@@ -28,9 +28,11 @@
 
 ## What it cannot do yet
 
-- Edit the Playlist arrangement (clips on tracks).
-- Make automation clips in the Playlist. From 0.6 "open the filter over 8 bars" records the knob move,
-  but FL keeps it in the pattern; for a Playlist clip right-click the knob → "Create automation clip".
+- Move or edit the clips you put on the Playlist yourself. From 0.12 AnySesh puts its own clips there:
+  "make a reference" lays out the whole song, and the song's parts go on as one clip at bar 1.
+- Make an automation clip in the Playlist for any knob. From 0.12 "make a reference" makes its own sidechain
+  clips; other knob moves ("open the filter over 8 bars", from 0.6) stay in the pattern. For a Playlist clip
+  right-click the knob → "Create automation clip".
 - Start a new project or open another one: use File → New / File → Open in FL.
 - Render or export audio.
 - Load third-party plugins into channels or mixer slots.
@@ -50,6 +52,15 @@ From 0.5: when you ask for one of these, or FL can't do a step, the chat shows w
   their window on the graphics card, and the picture comes out empty. In both cases the answer comes from the knob names.
 - **Presets by words** load the presets of FL's own synths. For another synth, load it in a channel first:
   AnySesh then picks among its own preset list.
+
+## Make a reference (0.12)
+
+- **Laying out the song takes FL's window for 5–6 minutes.** AnySesh draws clips on the Playlist with the mouse.
+  Do not click in FL meanwhile. When a window covers the Playlist, it stops and tells you; say "finish the
+  reference" and it goes on from there.
+- **Mixer inserts:** an FL 2026 project has a set number of them (16 in FL's default template). When they are all
+  taken, the parts go straight into the "All Drums" and "All Synth" buses, and "give it its own insert" answers
+  that no insert is free. Free one, or add inserts in FL's mixer, and ask again.
 
 ## Synth knobs and presets (0.10)
 
