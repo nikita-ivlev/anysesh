@@ -1,4 +1,4 @@
-# Known limitations — v0.3.0-alpha.1
+# Known limitations — v0.17.0-alpha.1
 
 ## Platform
 
@@ -55,9 +55,13 @@ From 0.5: when you ask for one of these, or FL can't do a step, the chat shows w
 
 ## Make a reference (0.12)
 
-- **Laying out the song takes FL's window for 5–6 minutes.** AnySesh draws clips on the Playlist with the mouse.
-  Do not click in FL meanwhile. When a window covers the Playlist, it stops and tells you; say "finish the
-  reference" and it goes on from there.
+- **Laying out the song takes some minutes.** From 0.17 AnySesh does not use your mouse and keyboard for it:
+  you can work in other programs, and FL may stay minimized. While your windows cover the Playlist, the layout
+  is slower in a long song. Do not click in FL meanwhile, and keep your mouse pointer off FL's window: AnySesh
+  waits up to a minute for it to leave. FL's own windows over the Playlist still stop the layout; AnySesh tells
+  you, and "finish the reference" goes on from where it stopped.
+- **The display stays on** while a reference is being made: with the display off, FL works about twenty times
+  slower.
 - **Mixer inserts:** an FL 2026 project has a set number of them (16 in FL's default template). When they are all
   taken, the parts go straight into the "All Drums" and "All Synth" buses, and "give it its own insert" answers
   that no insert is free. Free one, or add inserts in FL's mixer, and ask again.
